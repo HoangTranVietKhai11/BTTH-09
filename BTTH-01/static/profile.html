@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Nhóm Code4App - Thành viên</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #007BFF;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    main {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .member {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .member img {
+      width: 100px; height: 100px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+    .back-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background: #007BFF;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      text-align: center;
+      width: 200px;
+    }
+    .back-btn:hover {
+      background: #007BFF;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Danh sách thành viên nhóm</h1>
+  </header>
+  <main>
+    <div class="member">
+      <img src="https://via.placeholder.com/100" alt="Member 1">
+      <h3>Dương Xuân Hưng </h3>
+      <p>Nhóm trưởng - Phụ trách backend</p>
+    </div>
+    <div class="member">
+      <img src="https://via.placeholder.com/100" alt="Member 2">
+      <h3>Hoàng Trần Việt Khải</h3>
+      <p>Phụ trách frontend</p>
+    </div>
+    <div class="member">
+      <img src="https://via.placeholder.com/100" alt="Member 3">
+      <h3>Trần Trung Kiên </h3>
+      <p>Phụ trách database</p>
+    </div>
+    <div class="member">
+      <img src="https://via.placeholder.com/100" alt="Member 4">
+      <h3>Nguyễn Lê Trí Dũng</h3>
+      <p>Tester & documentation</p>
+    </div>
+      <div class="member">
+      <img src="https://via.placeholder.com/100" alt="Member 5">
+      <h3>Ngô Thanh Tùng</h3>
+      <p>Quản lý dự án</p>
+    </div>
+  </main>
+  <a href="index.html" class="back-btn">Quay lại trang chủ</a>
+</body>
+</html>

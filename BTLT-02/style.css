@@ -1,0 +1,46 @@
+body{
+    max-width: 470px;
+    max-width: 6px auto;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 48px;
+    
+
+}
+
+.box {
+    width: 144px;
+    height: 108px;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin: 1px;
+    display: inline-block;
+    box-shadow: 1px 2px 4px rgb(0, 0, 0.2);
+    font-size: 72px;
+    text-align: center;
+    line-height: 105px;
+}
+.green{
+    background: linear-gradient(to top, #56B870 0%, #a5c956 100%);
+
+}
+.red {
+    background: linear-gradient(to top, #c655be 0%, #cf0404 100%);
+
+}
+.yellow {
+    background: linear-gradient(to top, #c68255 0%, #ffe601 100%);
+    
+}
+.brown {
+    background: linear-gradient(to top, #e4eb84 0%, #f69503 100%);
+    
+}
+.blue {
+    background: linear-gradient(to top, #0487f3 0%, #026bfe 44%, #4096ee 100%);
+    
+}
+.purple {
+    background: linear-gradient(to top, #a88beb 0%, #f1a7f1 44%, #f8ceec 100%);
+    
+}

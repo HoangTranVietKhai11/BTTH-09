@@ -1,0 +1,20 @@
+body {
+    background: #f0f2f5; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+.btn-primary {
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 600;
+}

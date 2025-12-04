@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Nguyễn Tiến Minh</title>
+    <style>
+        :root {
+            --primary-color: #333333;
+            --secondary-color: #666666;
+            --accent-color: #D32F2F;
+            --bg-color: #FAFAFA;
+            --border-color: #e0e0e0;
+            --font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: var(--font-family); color: var(--secondary-color); background-color: var(--bg-color); line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem; }
+        a { text-decoration: none; color: var(--accent-color); transition: opacity 0.2s; }
+        a:hover { opacity: 0.8; }
+        h1, h2, h3 { color: var(--primary-color); }
+        .navbar { display: flex; flex-direction: column; align-items: flex-start; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); }
+        .nav_brand { font-size: 1.75rem; font-weight: 700; color: var(--primary-color); }
+        .nav { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+        .nav a { color: var(--secondary-color); font-weight: 500; }
+        .nav a.active { color: var(--accent-color); font-weight: 600; }
+        .footer { margin-top: 3rem; padding-top: 1.5rem; text-align: center; border-top: 1px solid var(--border-color); color: #999; }
+        .page-header { text-align: center; padding: 3rem 0; }
+        .page-header h1 { font-size: 2.5rem; }
+        .contact-info { max-width: 600px; margin: 2rem auto; text-align: center; }
+        .social-links a { margin: 0 0.5rem; font-weight: 500; }
+        @media (min-width: 768px) {
+            .navbar { flex-direction: row; justify-content: space-between; align-items: center; }
+            .nav { flex-direction: row; gap: 2rem; margin-top: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="navbar">
+            <a href="index.html" class="nav_brand">Nguyễn Tiến Minh</a>
+            <nav>
+                <ul class="nav">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="career.html">Sự nghiệp</a></li>
+                    <li><a href="achievements.html">Thành tích</a></li>
+                    <li><a href="contact.html" class="active">Liên hệ</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="page-header">
+                <h1>Thông tin liên hệ</h1>
+                <p>Theo dõi và ủng hộ huyền thoại Nguyễn Tiến Minh.</p>
+            </section>
+            <section class="contact-info">
+                <h3>Mạng xã hội chính thức</h3>
+                <p class="social-links">
+                    <a href="#">Instagram</a> | 
+                    <a href="#">Facebook</a>
+                </p>
+                <p style="margin-top: 1rem; color: #aaa;">Đây là một trang web ví dụ cho mục đích học tập và không có liên kết thực tế.</p>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>&copy; 2025 | Trang web được tạo cho mục đích học tập.</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<h1>List of feedback</h1>
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Name</th> <th>Email</th> <th>Attend</th> </tr>
+    </thead>
+    <tbody>
+        {{#each attendees}}
+        <tr>
+            <td>{{@index_plus_one}}</td> <td>{{this.name}}</td>
+            <td>{{this.email}}</td>
+            <td>{{this.attend}}</td>
+        </tr>
+        {{/each}}
+    </tbody>
+</table>
+<a href="/">Go home</a>
+
+<script>
+    Handlebars.registerHelper("index_plus_one", function(options) {
+        return options.data.index + 1;
+    });
+</script>

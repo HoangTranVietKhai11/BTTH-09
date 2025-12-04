@@ -1,0 +1,23 @@
+<h1>Confirm Your Attendance</h1>
+<form action="/register" method="POST">
+    <div>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+    <div>
+        <label for="email">Email address:</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    <div>
+        <label for="phone">Điện thoại:</label>
+        <input type="tel" id="phone" name="phone">
+    </div>
+    <div>
+        <label>Will you attend?</label>
+        <input type="radio" id="attend-yes" name="attend" value="yes" checked>
+        <label for="attend-yes">Yes</label>
+        <input type="radio" id="attend-no" name="attend" value="no">
+        <label for="attend-no">No</label>
+    </div>
+    <button type="submit">Submit</button>
+</form>

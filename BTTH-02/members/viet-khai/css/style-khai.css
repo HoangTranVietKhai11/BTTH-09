@@ -1,0 +1,2 @@
+/* Per-member stylesheet - defer to shared members.css */
+@import url('../members.css');

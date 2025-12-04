@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông tin Dương Xuân Hưng</title>
+    <link rel="stylesheet" href="../members.css">
+</head>
+
+<body>
+
+    <main>
+        <div class="profile-container">
+            <div class="avatar-container hidden">
+                <img src="./images/hung-avatar.jpg" alt="Ảnh Dương Xuân Hưng">
+            </div>
+
+            <div class="info-container hidden">
+                <div class="title-line"></div>
+                <h2>Dương Xuân Hưng</h2>
+                <p class="role">Trưởng Nhóm & Backend Developer</p>
+                <ul>
+                    <li><strong>Ngày sinh:</strong> 22/10/2005</li>
+                    <li><strong>Email:</strong> hung@example.com</li>
+                    <li><strong>Điện thoại:</strong> 0123 456 789</li>
+                </ul>
+                <a href="../../index.html" class="back-link">Quay về trang nhóm</a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        });
+
+        const hiddenElements = document.querySelectorAll('.hidden');
+        hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+
+</body>
+
+</html>

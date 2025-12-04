@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu Nhóm Code4App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <section class="hero-section">
+        <div class="container hero-inner">
+            <h1 class="logo-text hidden">Code 4 App</h1>
+            <nav class="hidden">
+                <a href="#">Home</a>
+                <a href="#about">About</a>
+                <a href="#">Contact</a>
+            </nav>
+            <!-- Audio player -->
+            <div class="audio-player hidden" aria-label="Audio player">
+                <audio id="audio" preload="metadata">
+                    <source src="./audio/khai-music.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                <div class="controls">
+                    <button id="shuffle" class="ap-btn" title="Shuffle" aria-pressed="false">
+                        <!-- shuffle svg -->
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M16 3h5v5l-2.5-2.5L16 8V3zM3 6h4.6l5.6 6-1.4 1.4L6 8.4V18H3V6z"></path>
+                        </svg>
+                    </button>
+                    <button id="prev" class="ap-btn essential" title="Previous" aria-label="Previous">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M6 6v12l8.5-6L6 6zm9 0v12h2V6h-2z"></path>
+                        </svg>
+                    </button>
+                    <button id="play" class="ap-btn essential" title="Play/Pause" aria-pressed="false">
+                        <!-- play icon; will be toggled by JS -->
+                        <svg id="play-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"
+                            aria-hidden="true">
+                            <path d="M8 5v14l11-7z"></path>
+                        </svg>
+                    </button>
+                    <button id="next" class="ap-btn essential" title="Next" aria-label="Next">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M6 6v12l8.5-6L6 6zm9 0v12h2V6h-2z" transform="translate(2,0)"></path>
+                        </svg>
+                    </button>
+
+                    <div class="progress-wrap">
+                        <input id="progress" type="range" min="0" max="100" value="0" aria-label="Track progress">
+                    </div>
+
+                    <button id="repeat" class="ap-btn" title="Repeat" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M7 7v4h10V7l4 4-4 4v-4H5V7h2z"></path>
+                        </svg>
+                    </button>
+                    <button id="mute" class="ap-btn" title="Mute/Unmute" aria-pressed="false">
+                        <svg id="mute-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"
+                            aria-hidden="true">
+                            <path d="M5 9v6h4l5 5V4L9 9H5z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="track-info"><span id="track-name">Khai - khai-music.mp3</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="image-section">
+        <div class="container image-card">
+            <img class="hidden" src="./images/group-photo.jpg" usemap="#image-map" alt="Ảnh nhóm Code4App">
+            <map name="image-map">
+            <area target="_self" alt="Việt Khải" title="Việt Khải" href="./members/viet-khai/index.html" coords="236,136,128,15,134,104,56,108,50,96,53,86" shape="poly">
+            <area target="_self" alt="Xuân Hưng" title="Xuân Hưng" href="./members/xuan-hung/index.html" coords="242,352,246,46,463,55,449,355" shape="poly">
+            <area target="_self" alt="Trung Kiên" title="Trung Kiên" href="./members/trung-kien/index.html" coords="27,600,43,307,314,312,323,598" shape="poly">
+        </map>
+        </div>
+    </section>
+
+    <section id="about" class="members-section">
+        <div class="container">
+            <article class="hidden">
+                <h2>Members of our group</h2>
+                <ul>
+                    <li><a href="./members/xuan-hung/index.html">Dương Xuân Hưng (nam)</a></li>
+                    <li><a href="./members/trung-kien/index.html">Trần Trung Kiên (nam)</a></li>
+                    <li><a href="./members/viet-khai/index.html">Hoàng Trần Việt Khải (nam)</a></li>
+                    <li><a href="./members/tri-dung/index.html">Nguyễn Lê Trí Dũng (nam)</a></li>
+                    <li><a href="./members/thanh-tung/index.html">Nguyễn Thanh Tùng (nam)</a></li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="hidden">&copy; 2025 Code4App</p>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        });
+
+        const hiddenElements = document.querySelectorAll('.hidden');
+        hiddenElements.forEach((el) => observer.observe(el));
+    </script>
+    <script>
+        // Audio player script
+        (function () {
+            const playlist = [
+                { src: './audio/khai-music.mp3', name: 'Khai - khai-music.mp3' },
+                { src: './audio/kien-music.mp3', name: 'Kiên - kien-music.mp3' },
+                { src: './audio/hung-music.mp3', name: 'Hưng - hung-music.mp3' }
+            ];
+
+            const audio = document.getElementById('audio');
+            const playBtn = document.getElementById('play');
+            const prevBtn = document.getElementById('prev');
+            const nextBtn = document.getElementById('next');
+            const muteBtn = document.getElementById('mute');
+            const shuffleBtn = document.getElementById('shuffle');
+            const repeatBtn = document.getElementById('repeat');
+            const progress = document.getElementById('progress');
+            const trackName = document.getElementById('track-name');
+
+            let idx = 0;
+            let isPlaying = false;
+
+            function loadTrack(i) {
+                idx = (i + playlist.length) % playlist.length;
+                audio.src = playlist[idx].src;
+                trackName.textContent = playlist[idx].name;
+                progress.value = 0;
+            }
+
+            function togglePlay() {
+                if (audio.paused) {
+                    audio.play();
+                } else {
+                    audio.pause();
+                }
+            }
+
+            playBtn.addEventListener('click', () => {
+                togglePlay();
+            });
+
+            prevBtn.addEventListener('click', () => { loadTrack(idx - 1); audio.play(); });
+            nextBtn.addEventListener('click', () => { loadTrack(idx + 1); audio.play(); });
+
+            // Shuffle / Repeat
+            let isShuffle = false;
+            let isRepeat = false;
+            shuffleBtn.addEventListener('click', () => {
+                isShuffle = !isShuffle;
+                shuffleBtn.setAttribute('aria-pressed', String(isShuffle));
+            });
+            repeatBtn.addEventListener('click', () => {
+                isRepeat = !isRepeat;
+                repeatBtn.setAttribute('aria-pressed', String(isRepeat));
+            });
+
+            muteBtn.addEventListener('click', () => {
+                audio.muted = !audio.muted;
+                muteBtn.setAttribute('aria-pressed', String(audio.muted));
+                // swap mute icon path (simple approach)
+                const muteIcon = document.getElementById('mute-icon');
+                if (audio.muted) {
+                    muteIcon.innerHTML = '<path d="M16.5 12c0-1.77-.77-3.37-1.98-4.47l1.42-1.42C18.07 7.74 19 9.77 19 12s-.93 4.26-2.06 5.89l-1.42-1.42c1.21-1.1 1.98-2.7 1.98-4.47zM5 9v6h4l5 5V4L9 9H5z"></path>';
+                } else {
+                    muteIcon.innerHTML = '<path d="M5 9v6h4l5 5V4L9 9H5z"></path>';
+                }
+            });
+
+            // update play/pause icon
+            function setPlayIcon(isPlaying) {
+                const playIcon = document.getElementById('play-icon');
+                if (isPlaying) {
+                    // pause icon
+                    playIcon.innerHTML = '<path d="M6 6h4v12H6zM14 6h4v12h-4z"></path>';
+                    playBtn.setAttribute('aria-pressed', 'true');
+                } else {
+                    // play icon
+                    playIcon.innerHTML = '<path d="M8 5v14l11-7z"></path>';
+                    playBtn.setAttribute('aria-pressed', 'false');
+                }
+            }
+            audio.addEventListener('play', () => { isPlaying = true; setPlayIcon(true); });
+            audio.addEventListener('pause', () => { isPlaying = false; setPlayIcon(false); });
+
+            audio.addEventListener('timeupdate', () => {
+                if (audio.duration) {
+                    const pct = Math.floor((audio.currentTime / audio.duration) * 100);
+                    progress.value = pct;
+                }
+            });
+
+            progress.addEventListener('input', (e) => {
+                if (audio.duration) {
+                    const pct = Number(e.target.value) / 100;
+                    audio.currentTime = pct * audio.duration;
+                }
+            });
+
+            audio.addEventListener('ended', () => {
+                if (isRepeat) {
+                    audio.currentTime = 0; audio.play();
+                    return;
+                }
+                if (isShuffle) {
+                    loadTrack(Math.floor(Math.random() * playlist.length)); audio.play();
+                    return;
+                }
+                loadTrack(idx + 1); audio.play();
+            });
+
+            // initialize
+            loadTrack(0);
+
+            // reveal the audio player when header shows
+            const ap = document.querySelector('.audio-player');
+            const headerObserver = new IntersectionObserver((entries) => {
+                entries.forEach(en => {
+                    if (en.isIntersecting) en.target.classList.add('show');
+                });
+            });
+            if (ap) headerObserver.observe(ap);
+        })();
+    </script>
+
+</body>
+
+</html>

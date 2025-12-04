@@ -1,0 +1,34 @@
+<h2>Simple Calculator</h2>
+<div class="mb-3">
+  <input type="number" id="num1" class="form-control" placeholder="Enter first number">
+  <select id="operator" class="form-select mt-2">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+  </select>
+  <input type="number" id="num2" class="form-control mt-2" placeholder="Enter second number">
+  <button id="calcBtn" class="btn btn-primary mt-3">Calculate</button>
+  <h4 class="mt-3">Result: <span id="result"></span></h4>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('calcBtn');
+  btn.addEventListener('click', () => {
+    const n1 = parseFloat(document.getElementById('num1').value);
+    const n2 = parseFloat(document.getElementById('num2').value);
+    const op = document.getElementById('operator').value;
+    let res = '';
+    if (!isNaN(n1) && !isNaN(n2)) {
+      switch (op) {
+        case '+': res = n1 + n2; break;
+        case '-': res = n1 - n2; break;
+        case '*': res = n1 * n2; break;
+        case '/': res = n2 !== 0 ? n1 / n2 : 'Cannot divide by 0'; break;
+      }
+    }
+    document.getElementById('result').textContent = res;
+  });
+});
+</script>

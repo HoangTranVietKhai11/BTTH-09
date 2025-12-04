@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sự nghiệp - Nguyễn Tiến Minh</title>
+    <style>
+        :root {
+            --primary-color: #333333; /* Màu chữ chính */
+            --secondary-color: #666666; /* Màu chữ phụ */
+            --accent-color: #D32F2F; /* Màu đỏ đậm làm điểm nhấn */
+            --bg-color: #FAFAFA; /* Màu nền */
+            --border-color: #e0e0e0;
+            --font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: var(--font-family); color: var(--secondary-color); background-color: var(--bg-color); line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem; }
+        a { text-decoration: none; color: var(--accent-color); }
+        h1, h2, h3 { color: var(--primary-color); }
+        .navbar { display: flex; flex-direction: column; align-items: flex-start; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); }
+        .nav_brand { font-size: 1.75rem; font-weight: 700; color: var(--primary-color); }
+        .nav { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+        .nav a { color: var(--secondary-color); font-weight: 500; transition: color 0.2s; }
+        .nav a:hover, .nav a.active { color: var(--accent-color); font-weight: 600; }
+        .footer { margin-top: 3rem; padding-top: 1.5rem; text-align: center; border-top: 1px solid var(--border-color); color: #999; }
+        .main-layout { display: flex; flex-direction: column; gap: 2rem; margin-top: 2rem; }
+        .side-nav { list-style: none; position: sticky; top: 2rem; }
+        .side-nav a { display: block; padding: 0.5rem 0; font-weight: 500; color: var(--secondary-color); }
+        .side-nav a:hover { color: var(--accent-color); }
+        .content-header { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 2rem; }
+        .content-image img { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        h2 { font-size: 1.5rem; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border-color); color: var(--accent-color); }
+        .content-text p { margin-bottom: 1rem; }
+        @media (min-width: 768px) {
+            .navbar { flex-direction: row; justify-content: space-between; align-items: center; }
+            .nav { flex-direction: row; gap: 2rem; margin-top: 0; }
+            .main-layout { flex-direction: row; }
+            .side { flex: 0 0 200px; }
+            .content { flex: 1; }
+            .content-header { flex-direction: row; align-items: center; }
+            .content-image { flex: 0 0 250px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="navbar">
+            <a href="index.html" class="nav_brand">Nguyễn Tiến Minh</a>
+            <nav>
+                <ul class="nav">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="career.html" class="active">Sự nghiệp</a></li>
+                    <li><a href="achievements.html">Thành tích</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="main-layout">
+            <aside class="side">
+                <ul class="side-nav">
+                    <li><a href="#section1">Những năm đầu sự nghiệp</a></li>
+                    <li><a href="#section2">Vươn tới đỉnh cao</a></li>
+                    <li><a href="#section3">Tượng đài bền bỉ</a></li>
+                </ul>
+            </aside>
+            <article class="content">
+                <section class="content-header">
+                    <div class="content-image">
+                        <img src="https://vtv1.mediacdn.vn/thumb_w/1000/2023/5/12/2791404221008101490216773539869557620803153n-16838841443621453911005.jpg" alt="Hình ảnh Nguyễn Tiến Minh">
+                    </div>
+                    <div>
+                        <h1>Hành trình sự nghiệp</h1>
+                        <p>Từ một cậu bé đến với cầu lông để rèn luyện sức khỏe, Nguyễn Tiến Minh đã trở thành một huyền thoại, một biểu tượng cho ý chí và sự cống hiến không ngừng nghỉ.</p>
+                    </div>
+                </section>
+                <section class="content-text">
+                    <h2 id="section1">Những năm đầu sự nghiệp (Trước 2009)</h2>
+                    <p>Nguyễn Tiến Minh đến với cầu lông từ năm 10 tuổi. Anh nhanh chóng bộc lộ tài năng và gặt hái nhiều thành công ở các giải trẻ. Năm 2002, anh lần đầu vô địch quốc gia khi mới 19 tuổi. Đây là giai đoạn anh khẳng định vị thế số 1 Việt Nam và bắt đầu tạo dựng tên tuổi ở khu vực Đông Nam Á, giành Huy chương Đồng tại SEA Games 2007.</p>
+                    <h2 id="section2">Vươn tới đỉnh cao (2009 - 2013)</h2>
+                    <p>Đây là giai đoạn rực rỡ nhất trong sự nghiệp của Tiến Minh. Anh liên tiếp tạo ra những cột mốc lịch sử cho cầu lông Việt Nam. Năm 2009, anh lọt vào top 10 thế giới. Đến tháng 12 năm 2010, anh vươn lên vị trí số 5 thế giới, thứ hạng cao nhất một tay vợt Việt Nam từng đạt được. Đỉnh cao của giai đoạn này là tấm Huy chương Đồng tại Giải vô địch thế giới 2013, một thành tích vô tiền khoáng hậu.</p>
+                    <h2 id="section3">Tượng đài bền bỉ (2014 - nay)</h2>
+                    <p>Dù đã qua thời kỳ đỉnh cao, Nguyễn Tiến Minh vẫn cho thấy sự bền bỉ đáng kinh ngạc. Anh trở thành vận động viên Việt Nam đầu tiên 4 lần liên tiếp tham dự Thế vận hội Olympic (2008, 2012, 2016, 2020). Anh tiếp tục thống trị giải quốc nội với hơn 11 lần vô địch quốc gia liên tiếp và luôn là tấm gương sáng, nguồn cảm hứng bất tận cho các thế hệ vận động viên trẻ.</p>
+                </section>
+            </article>
+        </main>
+        <footer class="footer">
+            <p>&copy; 2025 | Trang web được tạo cho mục đích học tập.</p>
+        </footer>
+    </div>
+</body>
+</html>

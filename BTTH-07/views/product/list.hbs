@@ -1,0 +1,17 @@
+{{!-- views/product/list.hbs --}}
+
+{{!-- views/product/list.hbs --}}
+
+<h2 class="mb-3">Danh sách sản phẩm</h2>
+
+{{!-- Div này sẽ chứa LƯỚI sản phẩm --}}
+<div id="product-list-container">
+    {{!-- Chúng ta gọi partial 'products.hbs' (tệp ở trên) --}}
+    {{> products products=products}}
+</div>
+
+{{!-- Div này sẽ chứa các NÚT phân trang --}}
+<div id="pagination-container">
+    {{!-- Chúng ta gọi partial 'pagination.hbs' --}}
+    {{> pagination pagination=pagination}}
+</div>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <header class="header">
+            <div class="header-icon">
+                <i class="fas fa-home"></i>
+            </div>
+            <form class="search-bar" id="search-form">
+                <input type="search" placeholder="Search" aria-label="Search" id="search-input">
+                <button type="submit">Search</button>
+            </form>
+        </header>
+
+        <aside class="sidebar">
+            <h3>Side Bar</h3>
+            <p>Special title treatment</p>
+        </aside>
+
+        <main class="main-content">
+            <h2>Main Content</h2>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>First</th>
+                        <th>Last</th>
+                        <th>Email</th>
+                        <th>Avatar</th>
+                    </tr>
+                </thead>
+                <tbody id="user-table-body">
+                    </tbody>
+            </table>
+
+            <nav class="pagination">
+                <ul id="pagination-controls">
+                    </ul>
+            </nav>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Your Company</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+</body>
+</html>

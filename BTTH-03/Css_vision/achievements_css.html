@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thành tích - Nguyễn Tiến Minh</title>
+    <style>
+        :root {
+            --primary-color: #333333;
+            --secondary-color: #666666;
+            --accent-color: #D32F2F;
+            --bg-color: #FAFAFA;
+            --border-color: #e0e0e0;
+            --font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: var(--font-family); color: var(--secondary-color); background-color: var(--bg-color); line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem; }
+        a { text-decoration: none; color: var(--accent-color); }
+        h1, h2, h3 { color: var(--primary-color); }
+        .navbar { display: flex; flex-direction: column; align-items: flex-start; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); }
+        .nav_brand { font-size: 1.75rem; font-weight: 700; color: var(--primary-color); }
+        .nav { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+        .nav a { color: var(--secondary-color); font-weight: 500; transition: color 0.2s; }
+        .nav a:hover, .nav a.active { color: var(--accent-color); font-weight: 600; }
+        .footer { margin-top: 3rem; padding-top: 1.5rem; text-align: center; border-top: 1px solid var(--border-color); color: #999; }
+        .page-header { text-align: center; padding: 3rem 0; }
+        .page-header h1 { font-size: 2.5rem; }
+        .achievement-list { list-style: none; margin-top: 2rem; max-width: 800px; margin-left: auto; margin-right: auto; }
+        .achievement-item { background-color: #fff; border: 1px solid var(--border-color); border-left: 4px solid var(--accent-color); padding: 1.25rem 1.5rem; margin-bottom: 1rem; border-radius: 4px; }
+        .achievement-item h3 { font-size: 1.2rem; }
+        @media (min-width: 768px) {
+            .navbar { flex-direction: row; justify-content: space-between; align-items: center; }
+            .nav { flex-direction: row; gap: 2rem; margin-top: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="navbar">
+            <a href="index.html" class="nav_brand">Nguyễn Tiến Minh</a>
+            <nav>
+                <ul class="nav">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="career.html">Sự nghiệp</a></li>
+                    <li><a href="achievements.html" class="active">Thành tích</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="page-header">
+                <h1>Thành Tích & Kỷ Lục</h1>
+                <p>Những cột mốc lịch sử đưa cầu lông Việt Nam ra bản đồ thế giới.</p>
+            </section>
+            <section>
+                <ul class="achievement-list">
+                    <li class="achievement-item">
+                        <h3>Huy chương Đồng Giải Vô địch thế giới</h3>
+                        <p>Năm 2013 - Thành tích cá nhân cao nhất của cầu lông Việt Nam</p>
+                    </li>
+                    <li class="achievement-item">
+                        <h3>Vươn lên hạng 5 thế giới</h3>
+                        <p>Tháng 12/2010 - Thứ hạng cao nhất trong sự nghiệp</p>
+                    </li>
+                    <li class="achievement-item">
+                        <h3>4 lần liên tiếp tham dự Olympic</h3>
+                        <p>Bắc Kinh 2008, London 2012, Rio 2016, Tokyo 2020</p>
+                    </li>
+                     <li class="achievement-item">
+                        <h3>Vô địch giải Mỹ mở rộng (US Open Grand Prix Gold)</h3>
+                        <p>Năm 2013</p>
+                    </li>
+                    <li class="achievement-item">
+                        <h3>Hơn 11 lần liên tiếp Vô địch quốc gia</h3>
+                        <p>Khẳng định vị thế số 1 tại Việt Nam trong hơn một thập kỷ.</p>
+                    </li>
+                </ul>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>&copy; 2025 | Trang web được tạo cho mục đích học tập.</p>
+        </footer>
+    </div>
+</body>
+</html>

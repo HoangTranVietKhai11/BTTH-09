@@ -1,0 +1,8 @@
+{{!-- views/partials/pagination.hbs --}}
+
+{{#if pagination.totalPages}}
+    <nav aria-label="Page navigation" class="d-flex justify-content-center mt-4">
+        {{!-- Gọi helper 'pagination' đã đăng ký trong server.js --}}
+        {{{pagination pagination.totalPages pagination.page pagination.url}}}
+    </nav>
+{{/if}}
