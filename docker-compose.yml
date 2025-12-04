@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  # Ứng dụng Node.js
+  app:
+    image: matuan/umt-app:v1
+    container_name: umt-1
+    # Ánh xạ port ra máy chủ để bạn truy cập bằng trình duyệt
+    ports:
+      - "3002:3000" 
+    # Tải biến môi trường từ file .env (ở bước 2)
+    env_file:
+      - .env
+    # Đảm bảo ứng dụng chạy sau khi database sẵn sàng
+    depends_on:
+      - mongo
+
+  # Dịch vụ MongoDB
+  mongo:
+    image: mongo:latest
+    container_name: mongodb
+    restart: always
+    # Để lưu trữ dữ liệu bền vững (dữ liệu không mất khi container bị xóa)
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:
